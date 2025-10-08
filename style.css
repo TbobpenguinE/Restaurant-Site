@@ -1,6 +1,8 @@
 body {
+    /* White background for minimalist look */
     background-color: #fff;
     font-family: 'Segoe UI', Arial, sans-serif;
+    /* Black text for minimalist look */
     color: #111;
 }
 
@@ -8,6 +10,7 @@ h1 {
     color: #111;
     font-size: 2.5em;
     font-weight: bold;
+    /* McDonald's yellow */
     border-bottom: 4px solid #FFC72C;
 }
 
@@ -16,7 +19,7 @@ h2 {
     font-size: 1.5em;
     font-weight: bold;
     background-color: #FFC72C;
-    display: inline-block; /* New property: https://www.w3schools.com/css/css_display_visibility.asp */
+    display: inline-block; /* New property: Makes the element only as wide as its content, so the background only covers the text. https://www.w3schools.com/css/css_display_visibility.asp */
     border-radius: 4px;
 }
 
@@ -27,8 +30,8 @@ ul {
 
 img {
     border: 2px solid #FFC72C;
-    border-radius: 12px; /* New property: https://www.w3schools.com/cssref/css3_pr_border-radius.php */
-    box-shadow: 2px 2px 8px #ccc; /* New property: https://www.w3schools.com/cssref/css3_pr_box-shadow.php */
+    border-radius: 12px; /* New property: Rounds the corners of the image. https://www.w3schools.com/cssref/css3_pr_border-radius.php */
+    box-shadow: 2px 2px 8px #ccc; /* New property: Adds a shadow behind the image. https://www.w3schools.com/cssref/css3_pr_box-shadow.php */
 }
 
 a {
@@ -43,6 +46,19 @@ div {
     background-color: #fff;
 }
 
+#literal-Gold {
+    color: gold;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.special-offer {
+    background-color: #FFF8DC; /* Light yellow background for special offers */
+    border: 2px dashed #FFA500; /* Orange dashed border */
+    padding: 10px;
+    margin: 15px 0;
+    font-size: 1.2em;
+    font-weight: bold;
 
 /*
 [ref code:]
